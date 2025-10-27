@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #e8f3ff 0%, #0073e6 50%, #003366 100%);
+  color: #000;
+  text-align: center;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.vhu-header {
+  width: 100%;
+  background: transparent;
+}
+
+.vhu-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0 10px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 90px !important;
+  height: auto !important;
+  margin-right: 20px;
+}
+
+
+.header-text h1 {
+  color: #003366;
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.header-text p {
+  color: #0066cc;
+  font-style: italic;
+  font-size: 16px;
+  margin: 5px 0 0;
+}
+
+/* ===== BANNER ===== */
+.vhu-banner {
+  width: 100%;
+  overflow: hidden;
+}
+
+.vhu-banner img {
+  width: 80%;
+  height: 60%;
+  object-fit: cover;
+  border-top: 2px solid #cde5ff;
+  border-bottom: 2px solid #cde5ff;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* ===== MENU ===== */
+.vhu-nav {
+  display: flex;
+  justify-content: center;
+  background: #f7fbff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 12px 0;
+  border-bottom: 2px solid #cde5ff;
+}
+
+.vhu-nav a {
+  color: #003366;
+  margin: 0 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+.vhu-nav a:hover {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 4px;
+}
+
+/* ===== MAIN ===== */
+main {
+  padding: 40px;
+  margin: 40px auto;
+  width: 85%;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+main img {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+footer {
+  background: #003366;
+  color: #fff;
+  padding: 25px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* ===== NÚT LÊN ĐẦU ===== */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #ff9900;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+#topBtn:hover {
+  background: #ffcc00;
+  color: #003366;
+}
